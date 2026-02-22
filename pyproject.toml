@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "promo-planning-agent"
+version = "0.1.0"
+description = "Promotion Planning AI Agent: LLM reasoning + MILP optimizer scaffold"
+authors = ["Your Name <you@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pulp = "^2.7"
+openai = "*"
+python-dotenv = "*"
+numpy = "*"
+pydantic = "*"
+
+[tool.poetry.dev-dependencies]
+pytest = "*"
+mypy = "*"
+black = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

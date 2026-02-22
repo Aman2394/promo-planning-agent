@@ -1,0 +1,6 @@
+pulp>=2.7
+openai
+python-dotenv
+numpy
+pydantic
+requests
